@@ -51,6 +51,7 @@ What to commit:
 * Any code you've written for the robot (i.e. testing tools, applications or actual robot control code, throw it all in the repository). This way, everything is backed up, and if something goes wrong, you can go to github and see what changed in every single commit (yours or otherwise) back to the beginning of time.
 * Documentation. Try to include a short readme that explains what your code does, if it's not immediately obvious
 * Write short commit messages that explain everything you did!
+
 What not to commit:
 
 * Video files

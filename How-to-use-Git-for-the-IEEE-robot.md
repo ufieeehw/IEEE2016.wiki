@@ -14,10 +14,10 @@ Now you'll probably never have to do that again.
 
 To download our repository, (repository meaning "where all of our code lives happily"), start a terminal, and go to your catkin workspace's src directory to do that, type
 
-cd ~/catkin_ws/src/
+    cd ~/catkin_ws/src/
 then
 
-git clone git@github.com:ufieeehw/IEEE2016.git
+    git clone git@github.com:ufieeehw/IEEE2016.git
 Now you have your very own copy of all of the robot code! You only have to do the above once to set it all up. The info below is what you'll do when you're writing robot code.
 
 Git can do a lot of really complex stuff, but you don't need to worry about all of that. All you need to know how to do for now is how to pull, commit and push.

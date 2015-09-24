@@ -46,13 +46,13 @@ Pull means "Download all the changes from github and apply them to my copy of th
 
 You can see what files you have changed by typing "git status" in the terminal inside of the IEEE2015 folder. If something is "not staged for commit," it won't be included in the commit you make. To include it in the commit, you can do "git add (filename)"
 
-What to commit:
+### What to commit:
 
 * Any code you've written for the robot (i.e. testing tools, applications or actual robot control code, throw it all in the repository). This way, everything is backed up, and if something goes wrong, you can go to github and see what changed in every single commit (yours or otherwise) back to the beginning of time.
 * Documentation. Try to include a short readme that explains what your code does, if it's not immediately obvious
 * Write short commit messages that explain everything you did!
 
-What not to commit:
+### What not to commit:
 
 * Video files
 * Family pictures (Unless your family is the robot)

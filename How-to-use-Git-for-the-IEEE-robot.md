@@ -1,4 +1,4 @@
-Please Review
+# Please Review
 How to write a commit message How to branch and merge These are both important and you will be expected to follow these guides religiously.
 
 Keep in mind that in IEEE, we follow a convention of prepending commits with a topic, like "XMega: Fix callback bug" or "Arm: Implement inverse kinematics". This is extremely important in projects this large.

@@ -3,7 +3,7 @@ How to write a commit message How to branch and merge These are both important a
 
 Keep in mind that in IEEE, we follow a convention of prepending commits with a topic, like "XMega: Fix callback bug" or "Arm: Implement inverse kinematics". This is extremely important in projects this large.
 
-Git
+# Git
 So let's say you've written some code, and it's beautiful, and it works. How do you add it to git? What the hell is this git thing the world keeps raving about?
 
 All of the robot-related code (whether it runs on the physical robot or not) lives here https://github.com/ufieeehw/IEEE2016

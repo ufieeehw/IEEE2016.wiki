@@ -59,4 +59,5 @@ You can see what files you have changed by typing "git status" in the terminal i
 * Compiled code and executables (Only send the source code)
 * Crimes (including but not limited to: Treason, First/Second/Third/Thirteenth degree murder, J Walking)
 * DS_Store files
+
 That's all. There's nothing else you need to know. If you mess things up, it's not that hard to fix it, so don't worry to much.

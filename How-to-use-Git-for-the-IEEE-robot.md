@@ -38,11 +38,11 @@ To add your own changes, do
     git stash apply
     git push # Upload your changes to github.
 
-Commit means "Make a snapshot of the code at this moment and save it." In short, the changes you commit are the ones that will go to github. You can choose which files to commit by doing git add (filename) or git add -A to add everything you've changed.
+* Commit means "Make a snapshot of the code at this moment and save it." In short, the changes you commit are the ones that will go to github. You can choose which files to commit by doing git add (filename) or git add -A to add everything you've changed.
 
-Push means "Send all of the commits that I've made to github" so everyone on the team can see it.
+* Push means "Send all of the commits that I've made to github" so everyone on the team can see it.
 
-Pull means "Download all the changes from github and apply them to my copy of the code" - importantly, this won't overwrite your work, it will only apply newly made changes. If there is a conflict (Someone edited the same lines of the same file) Git will warn you and ask you to resolve the conflict.
+* Pull means "Download all the changes from github and apply them to my copy of the code" - importantly, this won't overwrite your work, it will only apply newly made changes. If there is a conflict (Someone edited the same lines of the same file) Git will warn you and ask you to resolve the conflict.
 
 You can see what files you have changed by typing "git status" in the terminal inside of the IEEE2015 folder. If something is "not staged for commit," it won't be included in the commit you make. To include it in the commit, you can do "git add (filename)"
 

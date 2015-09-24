@@ -48,13 +48,14 @@ You can see what files you have changed by typing "git status" in the terminal i
 
 What to commit:
 
-Any code you've written for the robot (i.e. testing tools, applications or actual robot control code, throw it all in the repository). This way, everything is backed up, and if something goes wrong, you can go to github and see what changed in every single commit (yours or otherwise) back to the beginning of time.
-Documentation. Try to include a short readme that explains what your code does, if it's not immediately obvious
-Write short commit messages that explain everything you did!
+* Any code you've written for the robot (i.e. testing tools, applications or actual robot control code, throw it all in the repository). This way, everything is backed up, and if something goes wrong, you can go to github and see what changed in every single commit (yours or otherwise) back to the beginning of time.
+* Documentation. Try to include a short readme that explains what your code does, if it's not immediately obvious
+* Write short commit messages that explain everything you did!
 What not to commit:
 
-Video files
-Family pictures (Unless your family is the robot)
-Compiled code and executables (Only send the source code)
-Crimes
+* Video files
+* Family pictures (Unless your family is the robot)
+* Compiled code and executables (Only send the source code)
+* Crimes (including but not limited to: Treason, First/Second/Third/Thirteenth degree murder, J Walking)
+* DS_Store files
 That's all. There's nothing else you need to know. If you mess things up, it's not that hard to fix it, so don't worry to much.

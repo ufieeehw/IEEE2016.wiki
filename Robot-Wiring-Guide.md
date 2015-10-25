@@ -45,7 +45,6 @@ LF:
 * PIN1 -> Red    -> M1INA
 * PIN2 -> Green  -> M1INB
 * PIN3 -> Yellow -> M1PWM
-
 LR:
 * PIN4 -> Yellow -> M2PWM
 * PIN5 -> Green  -> M2INB
@@ -58,7 +57,6 @@ RF:
 * PIN1 -> Red    -> M1INA
 * PIN2 -> Green  -> M1INB
 * PIN3 -> Yellow -> M1PWM
-
 RR:
 * PIN4 -> Yellow -> M2PWM
 * PIN5 -> Green  -> M2INB

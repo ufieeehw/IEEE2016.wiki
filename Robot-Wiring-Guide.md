@@ -39,7 +39,7 @@ Blue pins connect to CS output on the Pololus, but are currently not implemented
 
 **AVR  -> Cable  -> Pololu**
 
-**Port F:**
+**Port F:**   
 LF:
 * PIN0 -> Black  -> M1EN
 * PIN1 -> Red    -> M1INA
@@ -52,7 +52,7 @@ LR:
 * PIN6 -> Red    -> M2INA
 * PIN7 -> Black  -> M2EN
 
-**Port E:**
+**Port E:**  
 RF:
 * PIN0 -> Black  -> M1EN
 * PIN1 -> Red    -> M1INA

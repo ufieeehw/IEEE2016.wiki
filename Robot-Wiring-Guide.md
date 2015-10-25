@@ -2,13 +2,14 @@
 
 Wire colors for pololu gearmotors:
 
-Modified   | Stock  | Function
-----------------------------------
-Black      | Red    | Motor VCC
-White      | Black  | Motor GND
-Gray       | Green  | Encoder GND
-Purple     | Blue   | Encoder VCC
-Blue       | Yellow | Encoder A White  | Encoder B
+`Stock  | Function`
+`---------------------------------------`
+`Red    | Motor VCC`
+`Black  | Motor GND`
+`Green  | Encoder GND`
+`Blue   | Encoder VCC`
+`Yellow | Encoder A `
+`White  | Encoder B`
 
 Connecting to the robot:
 

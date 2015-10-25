@@ -1,9 +1,9 @@
 # Motor Wiring
 
-RR = Right Rear (Black Heatshrink)
-RF = Right Front (Yellow Heatshrink)
-LR = Left Rear (White Heatshrink)
-LF = Left Front (Green Heatshrink)
+* RR = Right Rear (Black Heatshrink)
+* RF = Right Front (Yellow Heatshrink)
+* LR = Left Rear (White Heatshrink)
+* LF = Left Front (Green Heatshrink)
 
 ### Wire colors for pololu gearmotors
 ---

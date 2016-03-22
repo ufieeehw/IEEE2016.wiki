@@ -64,3 +64,8 @@ RR:
 * PIN5 -> Green  -> M2INB
 * PIN6 -> Red    -> M2INA
 * PIN7 -> Black  -> M2EN
+
+
+**Port D**
+IMU
+Pins 0 - 4;
